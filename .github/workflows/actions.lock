@@ -5,12 +5,12 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
-        - 'astral-sh/setup-uv@v10.3.3'
+        - 'astral-sh/setup-uv@v10.4.0'
         - 'dtolnay/rust-toolchain@v1'
-        - 'embarkstudios/cargo-deny-action@v2.1.1'
-        - 'j178/prek-action@v3.1.0'
+        - 'embarkstudios/cargo-deny-action@v2.1.5'
+        - 'j178/prek-action@v3.1.2'
         - 'swatinem/rust-cache@v2.9.3'
-        - 'taiki-e/install-action@v2.88.0'
+        - 'taiki-e/install-action@v2.90.11'
     '.github/workflows/on-pr.yml': []
     '.github/workflows/on-push.yml': []
     '.github/workflows/on-tag.yml': []
@@ -25,9 +25,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'astral-sh/setup-uv@v10.3.3':
-        ref: 'v10.3.3'
-        commit: 'sha1-68559e99cc807c1eb7e9238fd43a15bba460eec2'
+    'astral-sh/setup-uv@v10.4.0':
+        ref: 'v10.4.0'
+        commit: 'sha1-1db35dd8eee11c5894872e0b383ae6c406cf738d'
         owner_id: 115962839
         repo_id: 846733598
     'dtolnay/rust-toolchain@v1':
@@ -35,14 +35,14 @@ dependencies:
         commit: 'sha1-683b588c487a69d01f6c6ddf40f036ff682cc2c8'
         owner_id: 1940490
         repo_id: 260749683
-    'embarkstudios/cargo-deny-action@v2.1.1':
-        ref: 'v2.1.1'
-        commit: 'sha1-3c6349835b2b7b196a839186cb8b78e02f7b5f25'
+    'embarkstudios/cargo-deny-action@v2.1.5':
+        ref: 'v2.1.5'
+        commit: 'sha1-bb119f768ea239e765aeaef5769558d4f21213aa'
         owner_id: 44887257
         repo_id: 228054692
-    'j178/prek-action@v3.1.0':
-        ref: 'v3.1.0'
-        commit: 'sha1-44924fe9ef4a6f88253c4b6b1bf11c689d3ce53d'
+    'j178/prek-action@v3.1.2':
+        ref: 'v3.1.2'
+        commit: 'sha1-ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2'
         owner_id: 10510431
         repo_id: 1052387486
     'rust-lang/crates-io-auth-action@v1.0.6':
@@ -55,8 +55,8 @@ dependencies:
         commit: 'sha1-d1527c8f67ef9af357290475d4af4b0fab8f12e0'
         owner_id: 580492
         repo_id: 298565987
-    'taiki-e/install-action@v2.88.0':
-        ref: 'v2.88.0'
-        commit: 'sha1-86f7a0ffb25f40114606501a311ebcfaf882ea32'
+    'taiki-e/install-action@v2.90.11':
+        ref: 'v2.90.11'
+        commit: 'sha1-073e1fd0bc889c9aee68dbaaa927cde1b5653a83'
         owner_id: 43724913
         repo_id: 442947557
