@@ -11,10 +11,10 @@ jobs:
         with:
           toolchain: nightly
           components: clippy, rustfmt
-      - uses: taiki-e/install-action@v2.88.0
+      - uses: taiki-e/install-action@v2.90.11
         with:
           tool: cargo-sort@2.1.3
-      - uses: taiki-e/install-action@v2.88.0
+      - uses: taiki-e/install-action@v2.90.11
         with:
           tool: cargo-machete
       - uses: Swatinem/rust-cache@v2.9.3
@@ -54,10 +54,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: astral-sh/setup-uv@v10.3.3
-      - uses: j178/prek-action@v3.1.0
+      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: j178/prek-action@v3.1.2
       - name: Verify the workflow lockfile
-        uses: j178/prek-action@v3.1.0
+        uses: j178/prek-action@v3.1.2
         env:
           GH_TOKEN: ${{ github.token }}
         with:
@@ -67,6 +67,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: EmbarkStudios/cargo-deny-action@v2.1.1
+      - uses: EmbarkStudios/cargo-deny-action@v2.1.5
         with:
           manifest-path: Cargo.toml
