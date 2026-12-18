@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased
+## Version 0.11.1
+* Reject non-ASCII characters in base62 input
 
 ## Version 0.11.0
 * Upgrade (optional) jiff dependency from 0.2 to 1.0
